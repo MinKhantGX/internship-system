@@ -1,0 +1,9 @@
+<h2>My Profile</h2>
+<ul>
+  <li><strong>Username:</strong> {{ user.username }}</li>
+  <li><strong>Email:</strong> {{ user.email }}</li>
+  <li><strong>Student ID:</strong> {{ user.student_id }}</li>
+  <li><strong>Faculty:</strong> {{ user.faculty }}</li>
+  <li><strong>Role:</strong> {{ role }}</li>
+</ul>
+<a href="{% url 'dashboard' %}">Back to Dashboard</a>
